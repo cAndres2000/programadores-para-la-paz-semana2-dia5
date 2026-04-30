@@ -1,35 +1,35 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Carlos Andres Batista Cortina
+Fecha: 29/04/2026
+Nombre de la rama: Carlos_Andres_Batista_Cortina
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: Sí, dice "Formulario Participa". Funciona, aunque podría ser un poco más específico para que el usuario entienda de qué se trata antes de leer el párrafo.
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: Sí, el párrafo debajo del título lo explica bien y de forma tranquilizadora.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta: Sí, todos los campos tienen su etiqueta visible y bien conectada al input correspondiente.
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta: Sí, cualquier persona puede entenderlo sin dificultad.
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: Sí, solo pide lo esencial: nombre, propuesta y contacto opcional.
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta: Sí, el área de texto es amplia y tiene un placeholder que orienta bien al usuario.
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: Sí, pero le falta el atributo required, así que alguien podría enviar el formulario sin aceptarlo.
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta: Sí, "Enviar participación" es específico y va bien con el contexto.
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta: Sí, está bien organizada. Lo único es que los colores del texto y los bordes de los inputs dependen del navegador, lo que puede afectar el contraste en algunos casos.
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: Marcar nombre, propuesta y consentimiento como obligatorios agregando un required para evitar enviar datos vacíos.  Definir colores de texto y bordes para asegurar buen contraste Y agregar un mensaje de confirmación al enviar para que el usuario sepa que su participación fue recibida

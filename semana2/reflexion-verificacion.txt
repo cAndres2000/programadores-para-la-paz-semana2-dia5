@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Carlos Andres Batista Cortina
+Fecha: 29/04/2026
+Nombre de la rama:Carlos_Andres_Batista_Cortina
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -12,3 +12,12 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
 Respuesta:
+Compartir información sin verificar puede generar confusion y afectar a personas inocentes, por eso es importante verificar
+si algo es verdadero antes de difundirlo. Cuando una comundida verifica lo que comparte, resulta mas dificil de manipular y
+sus decisiones colectivas son mas justas. La accesibilidad tambien forma parte de esto: si una herramienta digital no puede
+ser usadas por todos, una parte de la comunidad queda excluida, y esto es desigualdad. El formulario "Participa" es un ejemplo
+de cómo la tecnología puede ser un puente entre los ciudadanos y quienes toman decisiones, dándole a cualquier persona un
+espacio para expresar lo que necesita, pero solo funciona como herramienta de participación real si esta bien diseñado, estructurado
+y es accesible para todos. Por eso detalles como etiquetas claras, campos oblicatorios bien marcados y un lenguaje sencillo
+no solo son decisiones de diseño, si no decisiones que ayudan a que todas las persona puedan usarlo sin dificultad. la 
+participación ciudadana digital empieza por garantizar que nadie se quede por fuera.
